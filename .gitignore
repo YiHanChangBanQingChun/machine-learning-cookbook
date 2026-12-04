@@ -1,2 +1,37 @@
+# ---- macOS 系统文件 ----
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+*.icloud
+
+# ---- Node.js / Vue 项目 ----
+node_modules/
+web/node_modules/
+web/dist/
+web/.vite/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.local
+
+# ---- Python（绘图脚本等） ----
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 编辑器与临时文件 ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+
+# 注意：docs/ 是 GitHub Pages 的构建产物，必须提交，不要忽略
